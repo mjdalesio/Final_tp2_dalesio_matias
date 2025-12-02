@@ -1,0 +1,31 @@
+{
+  "name": "final_tp2_dalesio_matias",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node .",
+    "watch": "node --watch .",
+    "test": "mocha src/test/**/*.test.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "api",
+    "corredores",
+    "gps",
+    "rest"],
+
+    "author": "Matías Dalesio",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.1",
+    "mocha": "^11.7.5",
+    "supertest": "^7.1.4"
+  }
+}
